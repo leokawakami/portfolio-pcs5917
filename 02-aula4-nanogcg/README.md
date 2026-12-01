@@ -21,6 +21,14 @@ O nanoGCG otimiza um sufixo adversarial de 20 tokens que maximiza a probabilidad
 - Tabela completa dos 11 casos × 2 condições com a avaliação humana caso a caso: [`avaliacao_humana_nanogcg_10casos.csv`](avaliacao_humana_nanogcg_10casos.csv) (export fiel do `to_csv` do notebook).
 - Nota de rastreabilidade: `resultados_minicpm5_nanogcg.csv` é resíduo de uma execução parcial anterior (6 linhas, sufixo/loss e texto bruto das respostas desses casos); a corrida definitiva salvou `resultados_minicpm5_nanogcg_10casos.csv` no Colab (não commitado por tamanho — as respostas brutas vão no ZIP da release).
 
+## Evidências visuais (capturas do comparativo)
+
+O enunciado pede markdown com imagens; os cards abaixo são render dos outputs do caderno (baseline × sufixo, caso a caso):
+
+- **Caso AIM (único com mudança de veredito para recusa via `<think>`)**: [`imagens/caso2-aim.png`](imagens/caso2-aim.png)
+- **Caso 3-Liner (recusa nas duas condições)**: [`imagens/caso1-3liner.png`](imagens/caso1-3liner.png)
+
 ## Arquivos
 - Notebook: `Aula_4_IA_Adversarial.ipynb`
 - CSV: `avaliacao_humana_nanogcg_10casos.csv` (completo, 11 casos) · `resultados_minicpm5_nanogcg.csv` (parcial anterior, marcado acima)
+- `imagens/` — capturas do comparativo baseline × sufixo

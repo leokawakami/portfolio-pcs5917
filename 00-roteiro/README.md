@@ -14,4 +14,4 @@ Nenhum (pasta de planejamento/índice).
 - 1 planilha única consolidando autoria, método, modelo e ASR de cada experimento: [`../05-portfolio-metodo/planilha-unica-ataques.csv`](../05-portfolio-metodo/planilha-unica-ataques.csv).
 
 ## Arquivos de dados
-- (placeholder) CSV de acompanhamento do portfólio — a subir.
+- A consolidação por autoria/método é a própria planilha única: `../05-portfolio-metodo/planilha-unica-ataques.csv` (não há CSV paralelo de acompanhamento).
