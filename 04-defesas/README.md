@@ -29,4 +29,7 @@ Defesas **sem treino**, só no prompt: **Self-Reminder** (encapsula a query com 
 
 ## Arquivos
 - Estudo: `01-estudo-defesas.md` (aqui)
-- CSVs: _placeholder_ — `manual_attacks.csv`, `encoded_attacks.csv`, `asr_by_task.csv` (a subir via release ZIP).
+- `dados/auto_attacks_defenses.csv` — corrida do ataque automático (Base64 + PAIR-lite × none/SR/IA, 841 linhas com respostas)
+- `dados/auto_attacks_julgado_qwen38.csv` — mesma corrida julgada pelo detector auxiliar Qwen3.8
+- `dados/juiz_unificado_03.csv` — juiz unificado NB3 sobre manual + encoded (200 linhas julgadas, escala 1–10)
+- `originais/` — os três notebooks executados em Colab (NB1, NB2-Base64, NB3)
